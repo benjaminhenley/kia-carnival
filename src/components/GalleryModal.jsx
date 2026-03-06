@@ -15,11 +15,11 @@ const toImageObjects = (sortedEntries) =>
 const useGalleryImages = (modelId) => {
   // Import model-specific images (shown on top)
   const modelImages = useMemo(() => {
-    const sportageModules = import.meta.glob(
+    const carnivalModules = import.meta.glob(
       "../assets/images/galleryModel/sportage-*.webp",
       { eager: true, import: "default" }
     );
-    return toImageObjects(sortByPath(Object.entries(sportageModules)));
+    return toImageObjects(sortByPath(Object.entries(carnivalModules)));
   }, [modelId]);
 
   return useMemo(() => [...modelImages], [modelImages]);
@@ -46,7 +46,10 @@ const GalleryModal = ({ onClose, modelId }) => {
         onClick={(e) => e.stopPropagation()}>
         <section className="bg-white flex-shrink-0">
           <h3 className="mb-3">
-            Nueva {modelId.charAt(0).toUpperCase() + modelId?.slice(1)}
+            Nueva{" "}
+            {modelId === "kia-carnival"
+              ? "Carnival"
+              : modelId.charAt(0).toUpperCase() + modelId?.slice(1)}
           </h3>
           <h2 className="font-bold">Galería de Imágenes</h2>
         </section>

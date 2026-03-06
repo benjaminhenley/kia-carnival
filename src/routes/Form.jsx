@@ -10,7 +10,7 @@ import { data } from "react-router-dom";
 
 export default function Form({ modelId }) {
   const [currentStep, setCurrentStep] = useState(
-    modelId === "sportage" ? 3 : 2
+    modelId === "kia-carnival" ? 3 : 2
   );
   const [model, setModel] = useState(autos.find((auto) => auto.id === modelId));
   const [currentColor, setCurrentColor] = useState(model.colors[0]);
@@ -40,9 +40,9 @@ export default function Form({ modelId }) {
       ubicacion: step5Data.provinciaNombre ?? "",
       newsletter: 0,
       contacto: 1,
-      origen: "Sportage-Website",
+      origen: "Carnival-Website",
       tipoLanding: "modelo",
-      modeloAuto: "Sportage",
+      modeloAuto: "Carnival",
 
       informacionExtra: {
         entregaAuto: step4Data.modelo ? "si" : "no",
@@ -130,7 +130,7 @@ export default function Form({ modelId }) {
         {/* Main Content */}
         <main className="container mx-auto md:px-4 py-10 md:py-20">
           {/* Page Title */}
-          <h1 className="font-bold mb-8">Personalizá tu Nueva Spotage</h1>
+          <h1 className="font-bold mb-8">Personalizá tu Nueva Carnival</h1>
 
           {/* Stepper */}
           <Stepper

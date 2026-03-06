@@ -16,13 +16,13 @@ export const router = createBrowserRouter(
           element: <Inicio />,
         },
         {
-          path: "sportage",
-          element: <Form modelId="sportage" />,
+          path: "kia-carnival",
+          element: <Form modelId="kia-carnival" />,
         },
       ],
     },
   ],
   {
-    basename: "/kia-sportage",
+    basename: "/kia-carnival",
   }
 );

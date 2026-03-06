@@ -27,7 +27,7 @@ const CompletedFormBanner = ({ name, setIsCompleted }) => {
         {/* Message */}
         <p
           className="text-gray-700 text-lg leading-relaxed mb-8"
-          id="confirmacion-kia-sportage">
+          id="confirmacion-kia-carnival">
           Muchas gracias por interesarte en nuestros vehículos.
           <br /> Vamos a estar contactándolo a la brevedad.
         </p>

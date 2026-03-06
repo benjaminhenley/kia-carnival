@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
-import SportageVideo from "../assets/videos/sportage-hero-desktop.mp4";
-import SportageVideoMobile from "../assets/videos/sportage-hero-mobile.mp4";
+import CarnivalVideo from "../assets/videos/sportage-hero-desktop.mp4";
+import CarnivalVideoMobile from "../assets/videos/sportage-hero-mobile.mp4";
 
 export const HomeBanner = () => {
   const mobileVideoRef = useRef(null);
@@ -40,7 +40,7 @@ export const HomeBanner = () => {
         {/* Imagen Mobile - Ahora con 100vh */}
         <video
           ref={mobileVideoRef}
-          src={SportageVideoMobile}
+          src={CarnivalVideoMobile}
           autoPlay
           loop
           muted
@@ -51,7 +51,7 @@ export const HomeBanner = () => {
         {/* Imagen Desktop */}
         <video
           ref={desktopVideoRef}
-          src={SportageVideo}
+          src={CarnivalVideo}
           autoPlay
           loop
           muted
@@ -61,9 +61,9 @@ export const HomeBanner = () => {
         </video>
         {/* Contenido - Ahora absolutamente posicionado tanto en móvil como en desktop */}
         <div className="absolute px-1 pb-3 inset-0 flex flex-col items-center justify-end text-white z-20">
-          <h1 className="font-bold animate-fade-in">Nueva Sportage</h1>
+          <h1 className="font-bold animate-fade-in">Nueva Carnival</h1>
           <p className="text-[1rem] py-1 xl:text-[1.5rem] 2xl:text-[2.5rem] 2xl:py-3 win:text-[1rem] win:py-1 mb-6 ">
-            Inspiración sin límites
+            Ampliá tus horizontes
           </p>
         </div>
       </div>

@@ -1,10 +1,10 @@
 import React from "react";
 import { images } from "../data/gallery";
 import MobileSlider from "./MobileSlider";
-import SportagePdf from "../assets/pdf/Ficha-Tecnica-Nueva_Sportage_25.pdf";
+import CarnivalPdf from "../assets/pdf/Ficha-Tecnica-Nueva_Sportage_25.pdf";
 import PillButton from "./ui/PillButton";
-import SportageVideo from "../assets/videos/sportage-hero-desktop.mp4";
-import SportageVideoMobile from "../assets/videos/sportage-hero-mobile.mp4";
+import CarnivalVideo from "../assets/videos/sportage-hero-desktop.mp4";
+import CarnivalVideoMobile from "../assets/videos/sportage-hero-mobile.mp4";
 
 const GalleryImage = ({ image, onImageClick, className = "" }) => (
   <img
@@ -20,11 +20,14 @@ const Gallery = ({ onImageClick }) => {
     <section className="bg-white px-4 py-10  md:p-20">
       <div className=" mx-auto">
         <h4 className="mb-2 md:mb-3">Características destacadas</h4>
-        <h2 className="font-bold mb-4 md:mb-5">Diseño que impone y atrae</h2>
+        <h2 className="font-bold mb-4 md:mb-5">
+          Diseño pensado para viajar mejor
+        </h2>
         <h5 className="mb-8 md:mb-16">
-          La nueva Kia Sportage combina diseño audaz, tecnología avanzada y
-          confort superior para elevar tu experiencia de manejo. No es solo un
-          SUV: es inspiración en movimiento.
+          La Carnival redefine lo que significa viajar con estilo: combina un
+          diseño elegante, un interior sorprendentemente amplio y tecnología
+          pensada para simplificar cada momento, ofreciendo un nivel de confort
+          que transforma cada recorrido.
         </h5>
 
         {/* Mobile Slider View */}
@@ -43,7 +46,7 @@ const Gallery = ({ onImageClick }) => {
               <div className="h-full w-full overflow-hidden row-span-2">
                 {/* <GalleryImage image={images[0]} onImageClick={onImageClick} />*/}
                 <video
-                  src={SportageVideo}
+                  src={CarnivalVideo}
                   autoplay
                   loop
                   muted
@@ -89,11 +92,11 @@ const Gallery = ({ onImageClick }) => {
         </div>
 
         <div className="my-10 flex justify-around items-center flex-col md:flex-row gap-5">
-          <a href={SportagePdf} download="Ficha-Tecnica-Nueva_Sportage_25">
-            <PillButton size="large" title="Ficha técnica Sportage" />
+          <a href={CarnivalPdf} download="Ficha-Tecnica-Nueva_Sportage_25">
+            <PillButton size="large" title="Ficha técnica Carnival" />
           </a>
-          <a href="sportage">
-            <PillButton size="large" title="Quiero mi sportage" />
+          <a href="kia-carnival">
+            <PillButton size="large" title="Quiero mi Carnival" />
           </a>
         </div>
       </div>

@@ -16,22 +16,22 @@ const Familia = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 ">
           {/* Left Content - Text Section */}
           <div className="flex flex-col ">
-            <h4 className="font-normal text-gray-600 mb-4">Nueva Sportage</h4>
+            <h4 className="font-normal text-gray-600 mb-4">Nueva Carnival</h4>
             <h2 className="font-[600] text-[#04141F] mb-6">
-              La nueva forma de moverte con inspiración
+              Ampliá tus horizontes
             </h2>
             <hr className="w-full border-[#04141F]/20 mb-8" />
 
             <div className="space-y-4 text-gray-700">
               <p className="text-base leading-relaxed">
-                Una silueta elegante y robusta, con parrilla distintiva y faros
-                LED de última generación que le dan carácter único. Cada detalle
-                está pensado para destacar en la ciudad y en la ruta.
+                Un diseño sofisticado, un interior sorprendentemente amplio y el
+                confort que transforma cada viaje en una experiencia mejor. La
+                Kia Carnival te invita a descubrir nuevas formas de moverte, de
+                viajar y de disfrutar cada momento.
               </p>
               <p className="text-base leading-relaxed font-bold">
-                Elegí la silueta de tu interés, su versión y color y un
-                Concesionario Kia te va a estar brindando más información a la
-                brevedad.
+                Elegí el color de tu preferencia y un Concesionario Kia te va a
+                estar brindando más información a la brevedad.
               </p>
             </div>
           </div>
@@ -63,7 +63,7 @@ const Familia = () => {
                 <div className="w-full flex justify-center">
                   <PillButton
                     onClick={() => handleConsultarPrecios(vehiculo.id)}
-                    title="Quiero mi Sportage"
+                    title="Quiero mi Carnival"
                     type="primary"
                     size="medium"
                     className="w-full md:w-fit"

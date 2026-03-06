@@ -1,26 +1,25 @@
-import SportageSUV  from "../assets/images/SportageSUV.webp"; 
+import CarnivalSUV from "../assets/images/SportageSUV.webp";
 
-import { sportageImagesByColor } from "./sportageSliderImages";
-
-
+import { carnivalImagesByColor } from "./sportageSliderImages";
 
 export const autos = [
   {
-    id: "sportage",
-    modelo: "Sportage",
-    nombre: "Sportage",
-    href: "/sportage",
+    id: "kia-carnival",
+    modelo: "Carnival",
+    nombre: "Carnival",
+    href: "/kia-carnival",
     target: "",
     esExterna: false,
     esNuevo: true,
-    foto: SportageSUV,
-    colors:sportageImagesByColor, 
+    foto: CarnivalSUV,
+    colors: carnivalImagesByColor,
     precio: (
       <>
         <p className="text-sm font-bold py-0.5">
-          <span className="font-regular text-kia-gray">Desde</span> $48.000USD
+          <span className="font-regular text-kia-gray">Desde</span> $65.000 USD
+          EX 2.2R A/T*
         </p>
-        <p className="text-sm font-bold py-0.5"></p>
+        <p className="text-sm font-bold py-0.5">$75.000 SX 2.2R A/T*</p>
       </>
     ),
   },

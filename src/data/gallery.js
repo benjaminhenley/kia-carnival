@@ -6,78 +6,82 @@ import image5 from "../assets/images/gallery/img-5.webp";
 import image6 from "../assets/images/gallery/img-6.webp";
 import image7 from "../assets/images/gallery/img-7.webp";
 import image8 from "../assets/images/gallery/img-8.webp";
-import SportageVideoMobile from "../assets/videos/sportage-hero-mobile.mp4";
+import image1Mobile from "../assets/images/gallery/img-1-mobile.webp";
+import image2Mobile from "../assets/images/gallery/img-2-mobile.webp";
+import image3Mobile from "../assets/images/gallery/img-3-mobile.webp";
+import image4Mobile from "../assets/images/gallery/img-4-mobile.webp";
+import image5Mobile from "../assets/images/gallery/img-5-mobile.webp";
+import image6Mobile from "../assets/images/gallery/img-6-mobile.webp";
+import image7Mobile from "../assets/images/gallery/img-7-mobile.webp";
+import image8Mobile from "../assets/images/gallery/img-8-mobile.webp";
+import CarnivalVideoMobile from "../assets/videos/sportage-hero-mobile.mp4";
 
 export const images = [
   {
     src: {
       desktop: image1,
-      mobile: SportageVideoMobile,
+      mobile: image1Mobile,
     },
-    alt: "Kia Sportage en movimiento por carretera",
-    modalTitle: "Video de Kia Sportage en movimiento por carretera",
+    alt: "Kia Carnival en movimiento por carretera",
+    modalTitle: "Video de Kia Carnival en movimiento por carretera",
     modalDescription: "",
     isVideo: true,
   },
   {
     src: {
       desktop: image2,
-      mobile: image2,
+      mobile: image2Mobile,
     },
-    alt: "Vista trasera de Kia Sportage mostrando faros LED",
-    modalDescription:
-      "Faros LED traseros con diseño envolvente que aportan mayor visibilidad y seguridad",
+    alt: "Puertas laterales automáticas de Kia Carnival",
+    modalDescription: "Puertas laterales automáticas",
   },
   {
     src: {
       desktop: image3,
-      mobile: image3,
+      mobile: image3Mobile,
     },
-    alt: "Frente de Kia Sportage con parrilla y faros LED verticales",
-    modalDescription:
-      "Faros LED de proyección con diseño vertical y nueva parrilla frontal con patrón distintivo",
+    alt: "Faros antiniebla delanteros LED DRL de Kia Carnival",
+    modalDescription: "Faros antiniebla delanteros LED DRL",
   },
   {
     src: {
       desktop: image4,
-      mobile: image4,
+      mobile: image4Mobile,
     },
-    alt: "Interior de Kia Sportage mostrando panel y cargador inalámbrico",
-    modalDescription: "Carga USB inalámbrica",
+    alt: 'Tablero digital de 12.3" de Kia Carnival',
+    modalDescription:
+      'Tablero digital de 12.3", conectividad Android Auto™ y Apple CarPlay™ inalámbricos',
   },
   {
     src: {
       desktop: image5,
-      mobile: image5,
+      mobile: image5Mobile,
     },
-    alt: "Pantalla doble panorámica y radio en Kia Sportage",
-    modalDescription:
-      "Doble pantalla panorámica de 12,3”, conectividad Android Auto™ y Apple CarPlay™ inalámbricos",
+    alt: "Doble techo solar de Kia Carnival",
+    modalDescription: "Doble techo solar",
   },
   {
     src: {
       desktop: image6,
-      mobile: image6,
+      mobile: image6Mobile,
     },
-    alt: "Baúl de Kia Sportage con apertura eléctrica inteligente",
-    modalDescription:
-      "Capacidad del baúl 503/1789 VDA LTS. (2° FILA / 1° FILA) con apertura eléctrica inteligente",
+    alt: "Faros traseros LED de Kia Carnival",
+    modalDescription: "Faros traseros LED",
   },
   {
     src: {
       desktop: image7,
-      mobile: image7,
+      mobile: image7Mobile,
     },
-    alt: "Detalle de transmisión automática de Kia Sportage",
-    modalDescription: "Transmisión automática de 8 marchas",
+    alt: "Climatizador automático de triple zona de Kia Carnival",
+    modalDescription: "Climatizador automático de triple zona",
   },
   {
     src: {
       desktop: image8,
-      mobile: image8,
+      mobile: image8Mobile,
     },
-    alt: "Latin Ncap",
-    modalDescription:
-      "Silueta audaz y refinada redefine lo que significa un SUV moderno",
+    alt: "Kia Carnival",
+    modalDescription: "Diseño pensado para viajar mejor",
   },
 ];

@@ -35,21 +35,23 @@ const CarImages = ({ currentColor, modelId }) => {
               className="w-full h-auto object-contain"
             />
           </div>
-          <div className="flex w-full justify-center z-10">
+          {/* <div className="flex w-full justify-center z-10">
             <RangeSlider
               min={0}
               max={totalPositions}
               value={currentPosition}
               onChange={handlePositionChange}
             />
-          </div>
+          </div> */}
         </div>
       </div>
       <div className="flex flex-col pt-5  md:flex-row gap-5 md:gap-10">
         {/* Disclaimer */}
         <h6 className=" text-[#05141F] font-light">
-          *Las imágenes son meramente referenciales todo el equipamiento varía según versión. Los colores mostrados son colores referenciales disponibles del modelo, la disponibilidad de los mismos va depender del stock. 
-          Su tonalidad puede variar en la unidad física.
+          *Las imágenes son meramente referenciales todo el equipamiento varía
+          según versión. Los colores mostrados son colores referenciales
+          disponibles del modelo, la disponibilidad de los mismos va depender
+          del stock. Su tonalidad puede variar en la unidad física.
         </h6>
         <div>
           <PillButton
